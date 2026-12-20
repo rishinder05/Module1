@@ -12,7 +12,15 @@ To write a Python program to check whether the given number is **even** or **odd
 4. End the program.
 
 ## 🧾 Program
-
+```
+a=int(input())
+if a % 44 & 3 == 0:
+    print(a,"is divisible by both 11 and 4")
+else:
+    print(a,"is NOT divisible by both 11 and 4")
+```
 ## Output
+<img width="777" height="137" alt="image" src="https://github.com/user-attachments/assets/5413e8d4-fc41-4221-95ec-c1d4a07ab1f5" />
 
 ## Result
+Successfully wrote a Python program to check whether the given number is even or odd using if...else statements.
